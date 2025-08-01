@@ -1,0 +1,82 @@
+library TestLibone {
+    /## The Greeting namespace contains functions for printing greeting messages.
+    # This namespace provides functionality for displaying various greeting messages
+    # to the console.
+    ##/
+    namespace Greeting {
+        /## Prints a simple hello message.
+        # This function prints a basic hello message to the console.
+        #
+        # @author Test Library Creator
+        ##/
+        function sayHello() {
+            print("Hello from TestLib1!");
+        }
+        
+        /## Prints a personalized greeting message.
+        # This function prints a greeting message with the provided name.
+        #
+        # @param name The name to include in the greeting
+        # @author Test Library Creator
+        ##/
+        function greetPerson(name) {
+            print("Hello " + name + "! Welcome to TestLib1!");
+        }
+        
+        /## Prints a farewell message.
+        # This function prints a goodbye message to the console.
+        #
+        # @author Test Library Creator
+        ##/
+        function sayGoodbye() {
+            print("Goodbye from TestLib1! Have a great day!");
+        }
+    }
+    
+    /## The Debug namespace contains functions for printing debug information.
+    # This namespace provides functionality for displaying debug messages
+    # and information to the console.
+    ##/
+    namespace Debug {
+        /## Prints a debug message with timestamp.
+        # This function prints a debug message with a simple timestamp.
+        #
+        # @param message The debug message to print
+        # @author Test Library Creator
+        ##/
+        function log(message) {
+            print("[DEBUG] " + message);
+        }
+        
+        /## Prints an error message.
+        # This function prints an error message with error formatting.
+        #
+        # @param error The error message to print
+        # @author Test Library Creator
+        ##/
+        function logError(error) {
+            print("[ERROR] " + error);
+        }
+        
+        /## Prints a warning message.
+        # This function prints a warning message with warning formatting.
+        #
+        # @param warning The warning message to print
+        # @author Test Library Creator
+        ##/
+        function logWarning(warning) {
+            print("[WARNING] " + warning);
+        }
+        
+        /## Prints information about a variable.
+        # This function prints the name and value of a variable for debugging.
+        #
+        # @param varName The name of the variable
+        # @param value The value of the variable
+        # @author Test Library Creator
+        ##/
+        function printVariable(varName, value) {
+            print("[DEBUG] Variable '" + varName + "' = " + value);
+        }
+    }
+} 

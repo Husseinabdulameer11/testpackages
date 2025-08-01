@@ -1,0 +1,108 @@
+library TestLibtwo {
+    /## The Logger namespace contains functions for printing log messages.
+    # This namespace provides functionality for displaying various types of log messages
+    # to the console with different formatting.
+    ##/
+    namespace Logger {
+        /## Prints an info log message.
+        # This function prints an informational message with info formatting.
+        #
+        # @param message The info message to print
+        # @author Test Library Creator
+        ##/
+        function info(message) {
+            print("[INFO] " + message);
+        }
+        
+        /## Prints a success message.
+        # This function prints a success message with success formatting.
+        #
+        # @param message The success message to print
+        # @author Test Library Creator
+        ##/
+        function success(message) {
+            print("[SUCCESS] " + message);
+        }
+        
+        /## Prints a verbose debug message.
+        # This function prints a detailed debug message for verbose logging.
+        #
+        # @param message The verbose message to print
+        # @author Test Library Creator
+        ##/
+        function verbose(message) {
+            print("[VERBOSE] " + message);
+        }
+        
+        /## Prints a critical error message.
+        # This function prints a critical error message with critical formatting.
+        #
+        # @param message The critical error message to print
+        # @author Test Library Creator
+        ##/
+        function critical(message) {
+            print("[CRITICAL] " + message);
+        }
+    }
+    
+    /## The Display namespace contains functions for printing formatted display messages.
+    # This namespace provides functionality for displaying formatted messages
+    # and information to the console with various styles.
+    ##/
+    namespace Display {
+        /## Prints a banner message.
+        # This function prints a banner-style message with decorative formatting.
+        #
+        # @param text The text to display in the banner
+        # @author Test Library Creator
+        ##/
+        function showBanner(text) {
+            print("==========================================");
+            print("           " + text);
+            print("==========================================");
+        }
+        
+        /## Prints a section header.
+        # This function prints a section header with underline formatting.
+        #
+        # @param title The title of the section
+        # @author Test Library Creator
+        ##/
+        function showSection(title) {
+            print(title);
+            print("------------------------------------------");
+        }
+        
+        /## Prints a bullet point.
+        # This function prints a message with bullet point formatting.
+        #
+        # @param text The text to display as a bullet point
+        # @author Test Library Creator
+        ##/
+        function showBullet(text) {
+            print("• " + text);
+        }
+        
+        /## Prints a numbered item.
+        # This function prints a message with numbered formatting.
+        #
+        # @param number The number for the item
+        # @param text The text to display
+        # @author Test Library Creator
+        ##/
+        function showNumbered(number, text) {
+            print(number + ". " + text);
+        }
+        
+        /## Prints a status message.
+        # This function prints a status message with status formatting.
+        #
+        # @param status The status to display
+        # @param message The message to display
+        # @author Test Library Creator
+        ##/
+        function showStatus(status, message) {
+            print("[" + status + "] " + message);
+        }
+    }
+} 
